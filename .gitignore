@@ -6,3 +6,7 @@ __pycache__/
 大雁塔/translate_epub/_p2.bat
 大雁塔/translate_epub/translate.log.err
 *.mp4
+
+# 加密前的明文，只留本地不上传
+思维/野兽绅士*.epub
+思维/迷男方法*.epub
